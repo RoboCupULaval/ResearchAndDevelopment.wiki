@@ -21,7 +21,7 @@ Ajouter photos, graphiques, listes, etc. qui montrent le progrès du sous-projet
 ## 11/11/1111
 Ajouter photos, graphiques, listes, etc. qui montrent le progrès du sous-projet depuis la dernière rencontre.
 
-[Mon image](images/exemple-de-sous-projet/img.jpg)
+![Mon image](images/exemple-de-sous-projet/img.jpg)
 
 # Exemple de tâche 2
 Membre(s) responsable(s) de cette tâche : John Doe
